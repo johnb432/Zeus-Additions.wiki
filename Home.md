@@ -3,6 +3,10 @@ This page was heavily inspired by [CBA's wiki home page](https://github.com/CBAT
 
 ## Features
 
+* Adds numerous modules
+* Adds the the ability to drag dead corpses as Zeus. In order to do so, you must be in the map screen.
+* Adds gravity to objects that don't have gravity, when a building is destroyed. This must be enabled in the CBA settings.
+
 ## Availability
 
 The latest stable release is available [here](https://github.com/johnb432/Zeus-Additions/releases/latest)
