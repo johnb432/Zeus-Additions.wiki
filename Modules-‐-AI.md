@@ -33,12 +33,22 @@ This module should be placed as close as possible to the building that you want 
 
 This module garrisons buildings with AI from factions available in the Zeus interface.
 
+- **Dynamic Simulation:** If enabled, the Dynamic Simulation System will apply to the group.
+- **Trigger:** If enabled, it will spawn a trigger which activates as soon as any player enters the trigger's radius.
+- **Size:** Trigger radius.
+- **Unit behaviour:** Behaviour the units are set to when garrisoned.
+
 1. Select "Premade" to select premade groups of AI, select "Custom" to select individual units.
 2. To select a unit or group, just double click it and it will be moved to the "current group" section.
 3. If you get a message with "unable to garrison all units - not enough positions", it means that the building you are trying to garrison doesn't have enough predefined positions to garrison the AI to.
 4. Once you have finished your selection, press ok and the AI will be spawned in.
 
-- **Dynamic Simulation:** If enabled, the Dynamic Simulation System will apply to the group.
-- **Trigger:** If enabled, it will spawn a trigger which activates as soon as any player enters the trigger's radius.
-- **Size:** Trigger radius.
-- **Unit behaviour:** Behaviour the units are set to when garrisoned.
+## Remove grenades from AI
+
+This module can be placed either on a specific unit, vehicle or anywhere.
+
+- **Selected:** Sides whose AI will have their grenades removed.
+- **Entire Group:** If the module was placed on a unit and the option is enabled, it will remove all grenades from all units in the unit's group.
+
+- If you place the module on a unit, it will still take the side selection into account.
+- If you place the module on a vehicle, it will take vehicle's commander as a reference.
