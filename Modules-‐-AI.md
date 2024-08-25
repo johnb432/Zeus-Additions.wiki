@@ -20,3 +20,17 @@ This module spawns a dog that can attack various sides.
 - **Search radius:** How far the dog will search for targets. The search center is the current position of the dog, which moves with the dog's movement.
 - **Damage:** How much damage the dog deals. When ACE medical is enabled, it will change the slider limits to allow for more damage.
 - **Disable AI Pathing:** The value is only used if the dog is peaceful. If the AI pathing is disabled, it will disable animal behaviour (see [BIS_fnc_animalBehaviour](https://community.bistudio.com/wiki/BIS_fnc_animalBehaviour))
+
+## Garrison Building
+
+This module garrisons buildings with AI from factions available in the Zeus interface.
+
+1. Select "Premade" to select premade groups of AI, select "Custom" to select individual units.
+2. To select a unit or group, just double click it and it will be moved to the "current group" section.
+3. If you get a message with "unable to garrison all units - not enough positions", it means that the building you are trying to garrison doesn't have enough predefined positions to garrison the AI to.
+4. Once you have finished your selection, press ok and the AI will be spawned in.
+
+- **Dynamic Simulation:** If enabled, the Dynamic Simulation System will apply to the group.
+- **Trigger:** If enabled, it will spawn a trigger which activates as soon as any player enters the trigger's radius.
+- **Size:** Trigger radius.
+- **Unit behaviour:** Behaviour the units are set to when garrisoned.
