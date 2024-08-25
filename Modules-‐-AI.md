@@ -1,5 +1,7 @@
 ## AI Crew Behaviour
 
+This module must be placed on a vehicle.
+
 The purpose of this module is to make AI behave a bit better when crewing a vehicle.
 
 - **Passenger dismount in combat:** Allow passengers to dismount while in combat.
@@ -9,9 +11,13 @@ The purpose of this module is to make AI behave a bit better when crewing a vehi
 
 ## [WIP] AI Driver
 
+This module must be placed on a vehicle that contains a player not in the driver's position.
+
 The purpose of this module is to be able to give players an AI driver who's controlled directly by the player commanding the vehicle. The player doesn't have to be in the commander's slot, but must be the leader of the vehicle.
 
 ## Attack Dog
+
+This module can be placed anywhere.
 
 This module spawns a dog that can attack various sides.
 
@@ -22,6 +28,8 @@ This module spawns a dog that can attack various sides.
 - **Disable AI Pathing:** The value is only used if the dog is peaceful. If the AI pathing is disabled, it will disable animal behaviour (see [BIS_fnc_animalBehaviour](https://community.bistudio.com/wiki/BIS_fnc_animalBehaviour))
 
 ## Garrison Building
+
+This module should be placed as close as possible to the building that you want to garrison. It tries to find a suitable building within 50 m.
 
 This module garrisons buildings with AI from factions available in the Zeus interface.
 
