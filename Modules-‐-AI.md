@@ -53,7 +53,7 @@ This module can be placed either on a specific unit, vehicle or anywhere.
 * If you place the module on a unit, it will still take the side selection into account.
 * If you place the module on a vehicle, it will take vehicle's commander as a reference.
 
-## Switch Unit
+# Switch Unit
 
 This module must be placed on an AI unit.
 
