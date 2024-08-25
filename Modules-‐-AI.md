@@ -51,5 +51,5 @@ This module can be placed either on a specific unit, vehicle or anywhere.
 - **Entire Group:** If the module was placed on a unit and the option is enabled, it will remove all grenades from all units in the unit's group.
 
 
-- If you place the module on a unit, it will still take the side selection into account.
-- If you place the module on a vehicle, it will take vehicle's commander as a reference.
+* If you place the module on a unit, it will still take the side selection into account.
+* If you place the module on a vehicle, it will take vehicle's commander as a reference.
