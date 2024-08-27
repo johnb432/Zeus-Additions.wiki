@@ -40,3 +40,4 @@ The purpose of this module is to create, delete, import, export and select loado
 2. Select an existing preset in `Select loadout preset` and press `Ok`. It will display a message at the top saying which preset you've selected.
 3. Place down the `Loadout: Set` module and place it down. It will display a message at the top saying which preset you've selected.
 4. Edit data by completely removing the existing data and pasting new data in its place.
+5. Press `Ok` to save.
