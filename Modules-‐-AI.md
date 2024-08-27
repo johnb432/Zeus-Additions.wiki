@@ -38,10 +38,10 @@ This module garrisons buildings with AI from factions available in the Zeus inte
 - **Size:** Trigger radius.
 - **Unit behaviour:** Behaviour the units are set to when garrisoned.
 
-1. Select "Premade" to select premade groups of AI, select "Custom" to select individual units.
-2. To select a unit or group, just double click it and it will be moved to the "current group" section.
-3. If you get a message with "unable to garrison all units - not enough positions", it means that the building you are trying to garrison doesn't have enough predefined positions to garrison the AI to.
-4. Once you have finished your selection, press ok and the AI will be spawned in.
+1. Select `Premade` to select premade groups of AI, select `Custom` to select individual units.
+2. To select a unit or group, just double click it and it will be moved to the `Current group` section.
+3. If you get a message with `unable to garrison all units - not enough positions`, it means that the building you are trying to garrison doesn't have enough predefined positions to garrison the AI to.
+4. Once you have finished your selection, press `Ok` and the AI will be spawned in.
 
 # Remove grenades from AI
 
