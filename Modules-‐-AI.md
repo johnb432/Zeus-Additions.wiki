@@ -58,3 +58,4 @@ This module can be placed either on a specific unit, vehicle or anywhere.
 This module must be placed on an AI unit.
 
 This module allows the Zeus to become a full player, instead of just remote controlled an AI.
+This can be useful for some interaction/actions, as they require players and don't account for remote controlled AI.
